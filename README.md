@@ -2,7 +2,7 @@
 
 <p align="center">A small Windows app for looking after the games on a TrimUI Brick Pro's SD card.</p>
 
-<p align="center"><a href="https://github.com/shnuggleberry/TiinoLeBrick-Downloads/releases/latest/download/TiinoLeBrick.exe"><img src="button.png" alt="Download for Windows" width="300"></a></p>
+<p align="center"><a href="https://github.com/shnuggleberry/TiinoLeBrick/releases/latest/download/TiinoLeBrick.exe"><img src="button.png" alt="Download for Windows" width="300"></a></p>
 
 <p align="center"><img src="steps.png" alt="1: Turn the Brick Pro off and put its SD card in your computer. 2: Drag a game file in. Its name and box art are found for you. 3: Press Eject card, put it back in the Brick Pro and have fun." width="100%"></p>
 
